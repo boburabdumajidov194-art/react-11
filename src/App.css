@@ -1,0 +1,175 @@
+img {
+    /* margin-left: 650px; */
+    width: 322px;
+    height: 322px;
+    margin: auto;
+    padding: 53px;
+}
+
+.img1 {
+    width: 369px;
+    height: 50px;
+    padding: 30px;
+
+}
+
+.box2 {
+
+    display: flex;
+    flex-direction: column-reverse;
+}
+.ota1{
+    width: 200px;
+    height: 200px;
+    border-radius: 15px;
+    border: 2px solid black;
+    position: relative;
+}
+.last{
+    
+    width: 190px;
+position: relative;
+}
+.last1{
+    position: absolute;
+    width: 190px;
+top: -150px;
+left: -50px;
+}
+.last2{
+    position: absolute;
+    width: 190px;
+top: -110px;
+left: -50px;
+}
+.last3{
+    position: absolute;
+    width: 190px;
+top: -70px;
+left: -50px;
+}
+
+.btnX{
+    position: absolute;
+    top: -10px;
+    right: -60px;
+}
+.btn1 {
+    /* width: 70px; */
+    /* height: 30px; */
+    /* background: none; */
+    /* border: none; */
+    /* border-radius: 15px; */
+    /* margin-top: 100px; */
+/* margin-bottom: -100px; */
+position: absolute;
+top: 600px;
+
+}
+
+.btn {
+    position: relative;
+    /* position: absolute; */
+    top: 10px;
+    /* left: 10px; */
+}
+.b1{
+    width: 319px;
+    height: 100px;
+    position: absolute;
+}
+.b2{
+    width: 319px;
+    height: 100px;
+    position: absolute;
+    top: 120px;
+}
+.b3{
+    width: 319px;
+    height: 100px;
+    position: absolute;
+    top: 240px;
+}
+.box1 {
+    width: 400px;
+    height: 500px;
+    background-color: #2C2F35;
+    border-radius: 15px;
+    border: 2px solid black;
+    position: relative;
+    position: absolute;
+    top: 300px;
+    left: 10px;
+}
+
+.ota {
+    display: flex;
+    width: 206px;
+    height: 46px;
+    margin: auto;
+margin-top: -60px;
+}
+
+h3 {
+    text-align: center;
+    color: white;
+    padding-top: 50px;
+}
+.power{
+    /* margin-bottom: 200px */
+    position: absolute;
+    top: 460px;
+    left: 0px;
+
+}
+.coin {
+    width: 42px;
+    height: 42px;
+    margin-left: 0px;
+}
+
+.count {
+    /* margin-left: 750px; */
+    font-size: 60px;
+    color: white;
+    /* text-align: center; */
+    margin-right: 50px;
+}
+
+.box {
+    margin: auto;
+    width: 428px;
+    height: 926px;
+    border-radius: 50px;
+    background-color: #2C2F35;
+    position: relative;
+}
+
+.first {
+    position: absolute;
+    top: 450px;
+    color: white;
+    left: 300px;
+    display: block;
+    animation: number;
+    animation-duration: 1s;
+
+}
+
+.second {
+    position: absolute;
+    top: 450px;
+    color: white;
+    left: 300px;
+    display: none;
+}
+
+@keyframes number {
+    from {
+        top: 450px;
+    }
+
+    to {
+        top: 300px;
+    }
+}
